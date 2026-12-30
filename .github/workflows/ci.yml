@@ -1,0 +1,26 @@
+name: Vision AI offline tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r requirement.txt -r ingestion/database/requirements_stage_2_1.txt -r serving/requirements_stage_4_1.txt
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -v

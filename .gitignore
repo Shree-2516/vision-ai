@@ -1,0 +1,59 @@
+# Credentials and local configuration
+.env
+.env.*
+!/.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Generated raw data, staging files and QA datasets
+/data/**
+!/data/.gitkeep
+!/data/live/
+!/data/live/.gitkeep
+
+# Local logs, database exports, and distribution archives
+*.log
+*.dump
+*.backup
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Power BI: local artifacts and caches, NOT PBIP source definitions
+*.pbix
+*.pbit
+*.abf
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json
+
+# Local reference image (not a project-generated diagram)
+/image.png

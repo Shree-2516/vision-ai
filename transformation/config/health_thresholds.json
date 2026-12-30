@@ -1,0 +1,10 @@
+{
+  "version": "vision-ai-demo-v1",
+  "default": {
+    "warning_failure_count": 40,
+    "warning_failure_rate_pct": 1.5,
+    "critical_failure_count": 80,
+    "critical_failure_rate_pct": 3.0
+  },
+  "services": {}
+}
